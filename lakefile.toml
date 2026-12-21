@@ -1,0 +1,5 @@
+name = "FixtureMirror"
+version = "0.1.0"
+defaultTargets = ["FixtureMirror"]
+[[lean_lib]]
+name = "FixtureMirror"
